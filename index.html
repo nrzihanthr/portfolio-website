@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nurjihan Rizky Thahira — IoT & Embedded Systems</title>
+  <meta name="description" content="Portfolio of Nurjihan Rizky Thahira (Zizi), Mechatronics and AI student at Universitas Pendidikan Indonesia, building IoT and embedded systems with ESP32.">
+  <meta name="theme-color" content="#ffe4ee">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nurjihan Rizky Thahira — IoT & Embedded Systems">
+  <meta property="og:description" content="Mechatronics and AI student at UPI. ESP32, sensors, MQTT and dashboards. Open to IoT and automation internships.">
+  <meta property="og:image" content="assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+<div class="bg-blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="top">
+  <div class="wrap nav__inner">
+    <a href="#top" class="logo" aria-label="Back to top">Nurjihan R. Thahira<span>.</span></a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__links" id="nav-links">
+      <a href="#work">Work</a>
+      <a href="#internship">Experience</a>
+      <a href="#journey">Journey</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#moments">Moments</a>
+      <a href="#contact" class="btn btn--primary btn--small magnetic">Say hi ✿</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="hi reveal">halo! I'm Nurjihan Rizky Thahira <span class="wave">👋</span></p>
+        <p class="nick reveal">but you can call me <b>Zizi</b> ✿</p>
+        <h1 class="hero__title reveal" style="--d:.08s">
+          I build <em>small systems<svg class="scribble" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 60 4, 120 4, 180 10 S 270 16, 297 6"/></svg></em>
+          that sense, talk &amp; show data.
+        </h1>
+        <p class="hero__lead reveal" style="--d:.16s">
+          Mechatronics &amp; AI student at Universitas Pendidikan Indonesia.
+          Most of my projects start with an ESP32 and a few sensors, then grow into
+          a small system with data and a dashboard.
+        </p>
+        <div class="hero__actions reveal" style="--d:.24s">
+          <a href="#work" class="btn btn--primary magnetic">See my work <span class="arr">→</span></a>
+          <a href="mailto:nurjihanrizkythahira@gmail.com" class="btn btn--ghost magnetic">Email me</a>
+        </div>
+        <dl class="stats reveal" style="--d:.32s">
+          <div><dt><span data-count="3">0</span><sup>rd</sup></dt><dd>national tech award</dd></div>
+          <div><dt>Top <span data-count="40">0</span></dt><dd>Gimersia 2026</dd></div>
+        </dl>
+      </div>
+
+      <div class="stage reveal" style="--d:.1s">
+        <canvas id="mesh" aria-hidden="true"></canvas>
+        <div class="ring" aria-hidden="true"></div>
+        <div class="blob">
+          <img src="assets/nurjihan.webp" alt="Portrait of Nurjihan Rizky Thahira" width="420" height="694">
+        </div>
+        <div class="sticker s1"><span class="mono">ESP32</span> ⚡ sensors</div>
+        <div class="sticker s2"><span class="mono">MQTT</span> → dashboard</div>
+        <div class="sticker s3">🏆 3rd · STEM Indonesia</div>
+        <div class="sticker s4"><i></i> open to internships</div>
+        <p class="hint">psst… drag the stickers ↑</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIBBONS -->
+  <div class="ribbons" aria-hidden="true">
+    <div class="ribbon r1"><div class="track">
+      <span>ESP32</span><span>HC-SR04</span><span>MQTT</span><span>Python</span><span>C / C++</span><span>Dashboards</span><span>Godot</span><span>NLP</span><span>AutoCAD</span><span>Sensors</span>
+    </div></div>
+    <div class="ribbon r2"><div class="track">
+      <span>3rd Place · Tech Innovation 2025</span><span>Top 40 · Gimersia 2026</span><span>Intern · Diskominfo Purwakarta</span><span>Teaching Assistant · Calculus</span><span>Mechatronics &amp; AI · UPI</span>
+    </div></div>
+  </div>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <header class="sec-intro reveal">
+        <p class="label">01 — Selected work</p>
+        <h2 class="h2">Things I've <em>wired up</em></h2>
+        <p>From breadboard to dashboard: sensors, firmware, data and a bit of game design along the way.</p>
+      </header>
+
+      <div class="cases">
+        <article class="case reveal">
+          <div class="case__media tint-1" data-cursor="Play">
+            <span class="tagpin">IoT · Real-time</span>
+            <div class="main">
+              <video src="assets/smart-entrance.mp4" poster="assets/smart-entrance-poster.webp" muted loop playsinline preload="none"
+                     aria-label="Screen recording of the Smart Entrance dashboard counting objects in real time"></video>
+            </div>
+            <div class="float float--tall">
+              <video src="assets/smart-entrance-demo.mp4" poster="assets/smart-entrance-hw.webp" muted loop playsinline preload="none"
+                     aria-label="Video of the ESP32 and ultrasonic sensor prototype on a breadboard"></video>
+            </div>
+          </div>
+          <div class="case__body">
+            <p class="domain">IoT · ESP32 · MQTT</p>
+            <h3>Smart Entrance</h3>
+            <p class="name">object detection &amp; counter</p>
+            <p>
+              An automatic entrance that detects objects with an ultrasonic sensor, counts
+              everything that passes, and shows the gate status through LED indicators.
+              Data is sent in real time over MQTT to a Python dashboard, with debounce and
+              hysteresis logic so readings stay stable.
+            </p>
+            <ul class="mini">
+              <li>ESP32 DevKit V1</li><li>HC-SR04</li><li>Arduino C++</li><li>PubSubClient</li>
+              <li>MQTT · HiveMQ</li><li>JSON</li><li>Python</li><li>paho-mqtt</li><li>Matplotlib</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case__media tint-2" data-cursor="Zoom" data-zoom="assets/verdant.webp" data-zoom-alt="Concept illustration of the VERDANT soil moisture sensor">
+            <span class="tagpin">Concept illustration</span>
+            <div class="main">
+              <img src="assets/verdant.webp" alt="Concept illustration of the VERDANT soil moisture sensor with an ESP32 and OLED display" loading="lazy" width="1200" height="800">
+            </div>
+          </div>
+          <div class="case__body">
+            <p class="domain">Embedded · Agriculture</p>
+            <h3>VERDANT</h3>
+            <p class="name">eco-friendly soil sensor</p>
+            <p>
+              Versatile Eco-friendly Resistive Device for Agriculture and Nature Technology.
+              A soil moisture sensor on ESP32 that uses graphite electrodes. The electronics are
+              reusable while the sensor part is swapped on its own, which cuts down electronic waste.
+            </p>
+            <ul class="mini">
+              <li>ESP32</li><li>Arduino IDE (C/C++)</li><li>Embedded systems</li><li>Graphite electrode sensor</li><li>AutoCAD</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case__media tint-3" data-cursor="Zoom" data-zoom="assets/zeko.webp" data-zoom-alt="ZEKO app screens">
+            <span class="tagpin">AI · EdTech</span>
+            <div class="main">
+              <img src="assets/zeko.webp" alt="ZEKO app screens: welcome, login and register" loading="lazy" width="1020" height="696">
+            </div>
+          </div>
+          <div class="case__body">
+            <p class="domain">AI · Speech · EdTech</p>
+            <h3>ZEKO</h3>
+            <p class="name">gamified speech learning</p>
+            <p>
+              An AI-based speaking practice app that helps children with ADHD improve their
+              communication skills through gamification. It combines NLP, Speech-to-Text and
+              Text-to-Speech to make each session interactive.
+            </p>
+            <ul class="mini">
+              <li>Python</li><li>NLP</li><li>Speech-to-Text</li><li>Text-to-Speech</li><li>Machine learning</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case__media tint-4" data-cursor="Zoom" data-zoom="assets/cecagen.webp" data-zoom-alt="Cecagen title screen">
+            <span class="tagpin">🏆 Top 40 · Gimersia 2026</span>
+            <div class="main">
+              <img src="assets/cecagen.webp" alt="Cecagen title screen showing Eca in a misty forest" loading="lazy" width="1200" height="675">
+            </div>
+          </div>
+          <div class="case__body">
+            <p class="domain">Game · Producer, designer &amp; programmer</p>
+            <h3>Cecagen</h3>
+            <p class="name">a spirit's way home</p>
+            <p>
+              Eca is a spirit trapped in the unseen world who wants to go home. The way back is
+              Lawang Sukma, a door with three locks that only open with offerings. Players run
+              the Warung Gaib and serve its guests so Eca can collect what she needs.
+            </p>
+            <ul class="mini">
+              <li>Godot Engine</li><li>GDScript</li><li>Git &amp; GitHub</li><li>VS Code</li>
+            </ul>
+            <a class="btn btn--ghost btn--small magnetic" href="https://syaww-19.itch.io/team-id-midnight-fiction-universitas-pendidikan-indonesia" target="_blank" rel="noopener">
+              Play on itch.io <span class="arr">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERNSHIP -->
+  <section class="section" id="internship">
+    <div class="wrap">
+      <header class="sec-intro reveal">
+        <p class="label">02 — Experience</p>
+        <h2 class="h2">Where I've <em>worked</em></h2>
+        <p>An internship inside a local government IT team, and a semester helping fellow students through calculus.</p>
+      </header>
+
+      <div class="interns">
+
+      <article class="intern reveal">
+        <div class="intern__body">
+          <p class="domain">Jul — Aug 2025 · Purwakarta</p>
+          <h3>Intern — Telecommunications &amp; Informatics</h3>
+          <p class="name">Dinas Komunikasi dan Informatika</p>
+          <p class="intern__org">Kabupaten Purwakarta · Telematics division</p>
+          <dl class="intern__facts">
+            <div><dt>Duration</dt><dd><span data-count="5">0</span> weeks</dd></div>
+            <div><dt>Period</dt><dd>24 Jul — 29 Aug 2025</dd></div>
+            <div><dt>Division</dt><dd>Telematics</dd></div>
+          </dl>
+          <button class="btn btn--primary btn--small magnetic" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">View certificate <span class="arr">↗</span></button>
+        </div>
+        <figure class="intern__cert" data-cursor="Zoom" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">
+          <img src="assets/cert-diskominfo.webp" alt="Internship certificate from Diskominfo Purwakarta" loading="lazy">
+          <figcaption>intern, done ✓</figcaption>
+        </figure>
+      </article>
+
+      <article class="intern intern--flip reveal">
+        <div class="intern__body">
+          <p class="domain">Odd semester 2025/2026 · UPI Purwakarta</p>
+          <h3>Teaching Assistant — Engineering Mathematics</h3>
+          <p class="name">Calculus course</p>
+          <p class="intern__org">Mechatronics &amp; Artificial Intelligence study program · Universitas Pendidikan Indonesia</p>
+          <dl class="intern__facts">
+            <div><dt>Role</dt><dd>Teaching assistant</dd></div>
+            <div><dt>Course</dt><dd>Calculus</dd></div>
+            <div><dt>Semester</dt><dd>Odd 2025/2026</dd></div>
+          </dl>
+          <button class="btn btn--primary btn--small magnetic" data-zoom="assets/cert-asdos.webp" data-zoom-alt="Teaching assistant certificate, Calculus course, UPI Purwakarta">View certificate <span class="arr">↗</span></button>
+        </div>
+        <figure class="intern__cert" data-cursor="Zoom" data-zoom="assets/cert-asdos.webp" data-zoom-alt="Teaching assistant certificate, Calculus course, UPI Purwakarta">
+          <img src="assets/cert-asdos.webp" alt="Teaching assistant certificate, Calculus course, UPI Purwakarta" loading="lazy" width="732" height="520">
+          <figcaption>asdos era ∫ dx ✓</figcaption>
+        </figure>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="section section--deep" id="journey">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="wrap split">
+      <header class="sec-intro sec-intro--sticky reveal">
+        <p class="label label--light">03 — Journey</p>
+        <h2 class="h2">Awards &amp; <em>education</em></h2>
+        <p>Competitions along the way and the campus where it all started.</p>
+      </header>
+
+      <ol class="timeline">
+        <li class="timeline__fill" aria-hidden="true"></li>
+        <li class="tl reveal">
+          <p class="tl__date">2026</p>
+          <h3>Top 40 — Gimersia 2026</h3>
+          <p class="tl__org">Team Midnight Fiction · Universitas Pendidikan Indonesia</p>
+          <p>Reached the top 40 with <em>Cecagen</em>, a narrative management game made in Godot.</p>
+        </li>
+        <li class="tl reveal">
+          <p class="tl__date">Nov 2025</p>
+          <h3>3rd Place — Tech Innovation Competition</h3>
+          <p class="tl__org">STEM Indonesia · National level</p>
+          <p>Awarded as a young innovator in a national competition advancing science, technology, engineering and mathematics.</p>
+          <button class="chip-btn" data-zoom="assets/cert-tech-innovation.webp" data-zoom-alt="Certificate: 3rd place, Tech Innovation Competition, STEM Indonesia">View certificate ↗</button>
+        </li>
+        <li class="tl reveal">
+          <p class="tl__date">Education</p>
+          <h3>Mechatronics &amp; Artificial Intelligence</h3>
+          <p class="tl__org">Universitas Pendidikan Indonesia · Purwakarta campus</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TOOLKIT -->
+  <section class="section" id="toolkit">
+    <div class="wrap">
+      <header class="sec-intro reveal">
+        <p class="label">04 — Toolkit</p>
+        <h2 class="h2">What I <em>work with</em></h2>
+      </header>
+      <div class="skills">
+        <div class="skill reveal" style="--d:0s"><span class="skill__ico">🔌</span><h3>Hardware</h3>
+          <ul><li>ESP32</li><li>Ultrasonic sensor HC-SR04</li><li>Resistive soil sensors</li><li>LED &amp; voltage dividers</li></ul></div>
+        <div class="skill reveal" style="--d:.06s"><span class="skill__ico">⚙️</span><h3>Firmware</h3>
+          <ul><li>C / C++</li><li>Arduino IDE</li><li>Debounce &amp; hysteresis logic</li></ul></div>
+        <div class="skill reveal" style="--d:.12s"><span class="skill__ico">📡</span><h3>Connectivity</h3>
+          <ul><li>MQTT (HiveMQ)</li><li>WiFi · PubSubClient</li><li>JSON payloads</li></ul></div>
+        <div class="skill reveal" style="--d:.18s"><span class="skill__ico">🧠</span><h3>Data &amp; AI</h3>
+          <ul><li>Python</li><li>paho-mqtt · Matplotlib</li><li>NLP · STT · TTS</li><li>Machine learning</li></ul></div>
+        <div class="skill reveal" style="--d:.24s"><span class="skill__ico">🛠️</span><h3>Tools</h3>
+          <ul><li>Git &amp; GitHub</li><li>VS Code</li><li>AutoCAD</li><li>Godot · GDScript</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOMENTS -->
+  <section class="section section--soft" id="moments">
+    <div class="wrap">
+      <header class="sec-intro reveal">
+        <p class="label">05 — Moments</p>
+        <h2 class="h2">Proud <em>moments</em></h2>
+        <p>Little snapshots from the bench, the stage and the screen. Tap one to look closer.</p>
+      </header>
+      <div class="wall">
+        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-tech-innovation.webp" data-zoom-alt="Certificate: 3rd place, Tech Innovation Competition">
+          <div class="ph"><img src="assets/cert-tech-innovation.webp" alt="" loading="lazy"></div>
+          <figcaption>3rd place! 🏆<small>Tech Innovation · Nov 2025</small></figcaption>
+        </figure>
+        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/smart-entrance-hw.webp" data-zoom-alt="ESP32 and HC-SR04 prototype on a breadboard">
+          <div class="ph"><img src="assets/smart-entrance-hw.webp" alt="" loading="lazy"></div>
+          <figcaption>late-night wiring<small>Smart Entrance prototype</small></figcaption>
+        </figure>
+        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cecagen.webp" data-zoom-alt="Cecagen title screen">
+          <div class="ph"><img src="assets/cecagen.webp" alt="" loading="lazy"></div>
+          <figcaption>Top 40 Gimersia ✦<small>Cecagen · 2026</small></figcaption>
+        </figure>
+        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">
+          <div class="ph"><img src="assets/cert-diskominfo.webp" alt="" loading="lazy"></div>
+          <figcaption>intern, done ✓<small>Diskominfo Purwakarta · 2025</small></figcaption>
+        </figure>
+        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/smart-entrance-poster.webp" data-zoom-alt="Smart Entrance dashboard">
+          <div class="ph"><img src="assets/smart-entrance-poster.webp" alt="" loading="lazy"></div>
+          <figcaption>16 objects counted<small>MQTT dashboard</small></figcaption>
+        </figure>
+        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/verdant.webp" data-zoom-alt="VERDANT concept illustration">
+          <div class="ph"><img src="assets/verdant.webp" alt="" loading="lazy"></div>
+          <figcaption>for the soil 🌱<small>VERDANT concept</small></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact reveal">
+        <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
+        <p class="label label--light">06 — Contact</p>
+        <h2>Let's build something <em>together</em></h2>
+        <p>Looking for an IoT or automation intern? I'd love to hear about your team and what you're building.</p>
+        <div class="mail">
+          <a class="mail__addr" href="mailto:nurjihanrizkythahira@gmail.com">nurjihanrizkythahira@gmail.com</a>
+          <button class="copy" data-copy="nurjihanrizkythahira@gmail.com">Copy email</button>
+        </div>
+        <div class="contact__links">
+          <a href="https://github.com/nrzihanthr" target="_blank" rel="noopener" class="btn btn--light magnetic">GitHub ↗</a>
+          <span class="where">📍 Purwakarta, Indonesia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p class="logo">Nurjihan Rizky Thahira<span>.</span></p>
+    <p>© <span id="year">2026</span> Nurjihan Rizky Thahira · made with ESP32-level patience ♡</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox">
+  <button class="lightbox__close" aria-label="Close">×</button>
+  <img alt="">
+</dialog>
+
+<script src="script.js" defer></script>
+</body>
+</html>
