@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nurjihan Rizky Thahira — IoT & Embedded Systems</title>
+  <title>Nurjihan Rizky Thahira | IoT & Embedded Systems</title>
   <meta name="description" content="Portfolio of Nurjihan Rizky Thahira (Zizi), Mechatronics and AI student at Universitas Pendidikan Indonesia, building IoT and embedded systems with ESP32.">
   <meta name="theme-color" content="#ffe4ee">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Nurjihan Rizky Thahira — IoT & Embedded Systems">
+  <meta property="og:title" content="Nurjihan Rizky Thahira | IoT & Embedded Systems">
   <meta property="og:description" content="Mechatronics and AI student at UPI. ESP32, sensors, MQTT and dashboards. Open to IoT and automation internships.">
   <meta property="og:image" content="assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -36,7 +36,7 @@
       <a href="#journey">Journey</a>
       <a href="#toolkit">Toolkit</a>
       <a href="#moments">Moments</a>
-      <a href="#contact" class="btn btn--primary btn--small magnetic">Say hi ✿</a>
+      <a href="#contact" class="btn btn--primary btn--small magnetic">Contact</a>
     </nav>
   </div>
 </header>
@@ -47,16 +47,13 @@
   <section class="hero">
     <div class="wrap hero__grid">
       <div class="hero__copy">
-        <p class="hi reveal">halo! I'm Nurjihan Rizky Thahira <span class="wave">👋</span></p>
-        <p class="nick reveal">but you can call me <b>Zizi</b> ✿</p>
+        <p class="hi reveal">Hi, I'm Nurjihan Rizky Thahira <span class="wave">👋</span></p>
+        <p class="nick reveal">friends call me <b>Zizi</b></p>
         <h1 class="hero__title reveal" style="--d:.08s">
-          I build <em>small systems<svg class="scribble" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 60 4, 120 4, 180 10 S 270 16, 297 6"/></svg></em>
-          that sense, talk &amp; show data.
+          I like building <em>IoT projects<svg class="scribble" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 60 4, 120 4, 180 10 S 270 16, 297 6"/></svg></em> with ESP32 and sensors.
         </h1>
         <p class="hero__lead reveal" style="--d:.16s">
-          Mechatronics &amp; AI student at Universitas Pendidikan Indonesia.
-          Most of my projects start with an ESP32 and a few sensors, then grow into
-          a small system with data and a dashboard.
+          I'm a Mechatronics and AI student at Universitas Pendidikan Indonesia, Purwakarta campus. Most of my projects start on a breadboard with an ESP32 and a few sensors, and I usually end up making a dashboard to see the data.
         </p>
         <div class="hero__actions reveal" style="--d:.24s">
           <a href="#work" class="btn btn--primary magnetic">See my work <span class="arr">→</span></a>
@@ -78,7 +75,7 @@
         <div class="sticker s2"><span class="mono">MQTT</span> → dashboard</div>
         <div class="sticker s3">🏆 3rd · STEM Indonesia</div>
         <div class="sticker s4"><i></i> open to internships</div>
-        <p class="hint">psst… drag the stickers ↑</p>
+        <p class="hint">(you can drag these around)</p>
       </div>
     </div>
   </section>
@@ -97,9 +94,9 @@
   <section class="section" id="work">
     <div class="wrap">
       <header class="sec-intro reveal">
-        <p class="label">01 — Selected work</p>
-        <h2 class="h2">Things I've <em>wired up</em></h2>
-        <p>From breadboard to dashboard: sensors, firmware, data and a bit of game design along the way.</p>
+        <p class="label">01 / Work</p>
+        <h2 class="h2">My <em>projects</em></h2>
+        <p>Things I've made in class, for competitions and on my own.</p>
       </header>
 
       <div class="cases">
@@ -120,10 +117,7 @@
             <h3>Smart Entrance</h3>
             <p class="name">object detection &amp; counter</p>
             <p>
-              An automatic entrance that detects objects with an ultrasonic sensor, counts
-              everything that passes, and shows the gate status through LED indicators.
-              Data is sent in real time over MQTT to a Python dashboard, with debounce and
-              hysteresis logic so readings stay stable.
+              An automatic gate that uses an ultrasonic sensor to detect objects and count how many pass by. LEDs show whether the gate is open or closed. The ESP32 sends the data over MQTT to a Python dashboard. I added debounce and hysteresis so the readings don't jump around.
             </p>
             <ul class="mini">
               <li>ESP32 DevKit V1</li><li>HC-SR04</li><li>Arduino C++</li><li>PubSubClient</li>
@@ -144,10 +138,7 @@
             <h3>VERDANT <span class="badge"><i></i>In research &amp; development</span></h3>
             <p class="name">eco-friendly soil sensor</p>
             <p>
-              Versatile Eco-friendly Resistive Device for Agriculture and Nature Technology.
-              A soil moisture sensor on ESP32 that uses graphite electrodes. The electronics are
-              reusable while the sensor part is swapped on its own, which cuts down electronic waste.
-              VERDANT is still in the research and development stage.
+              VERDANT stands for Versatile Eco-friendly Resistive Device for Agriculture and Nature Technology. It's a soil moisture sensor made from graphite electrodes and read by an ESP32. When the sensor wears out, only that part gets replaced and the electronics can be used again, so there's less e-waste. This one is still in research and development.
             </p>
             <ul class="mini">
               <li>ESP32</li><li>Arduino IDE (C/C++)</li><li>Embedded systems</li><li>Graphite electrode sensor</li><li>AutoCAD</li>
@@ -167,9 +158,7 @@
             <h3>ZEKO <span class="badge"><i></i>Prototype</span></h3>
             <p class="name">gamified speech learning</p>
             <p>
-              An AI-based speaking practice app that helps children with ADHD improve their
-              communication skills through gamification. It combines NLP, Speech-to-Text and
-              Text-to-Speech to make each session interactive. ZEKO is currently a prototype.
+              A speaking practice app for children with ADHD. It uses NLP, speech-to-text and text-to-speech, and turns the practice into a game so kids stay interested. It's still a prototype.
             </p>
             <ul class="mini">
               <li>Python</li><li>NLP</li><li>Speech-to-Text</li><li>Text-to-Speech</li><li>Machine learning</li>
@@ -189,9 +178,7 @@
             <h3>Cecagen</h3>
             <p class="name">a spirit's way home</p>
             <p>
-              Eca is a spirit trapped in the unseen world who wants to go home. The way back is
-              Lawang Sukma, a door with three locks that only open with offerings. Players run
-              the Warung Gaib and serve its guests so Eca can collect what she needs.
+              A narrative management game made in Godot. You play as Eca, a spirit stuck in the unseen world. To get home she has to open Lawang Sukma, a door with three locks, using offerings she collects from guests at the Warung Gaib. I was the producer, game designer and programmer.
             </p>
             <ul class="mini">
               <li>Godot Engine</li><li>GDScript</li><li>Git &amp; GitHub</li><li>VS Code</li>
@@ -209,34 +196,29 @@
   <section class="section" id="internship">
     <div class="wrap">
       <header class="sec-intro reveal">
-        <p class="label">02 — Experience</p>
-        <h2 class="h2">Where I've <em>worked</em></h2>
-        <p>A nationally funded village empowerment program, an internship inside a local government IT team, and a semester assisting in Engineering Mathematics.</p>
+        <p class="label">02 / Experience</p>
+        <h2 class="h2">Work &amp; <em>organization</em></h2>
+        <p>Programs and roles I've been part of outside my own projects.</p>
       </header>
 
       <div class="interns">
 
       <article class="intern intern--feature reveal">
         <div class="intern__body">
-          <p class="domain">2 Jun — 2 Oct 2026 · Desa Karoya, Purwakarta</p>
-          <h3>Implementation Team — PPK Ormawa 2026 <span class="badge"><i></i>Funded</span></h3>
-          <p class="name">KARISMA · Karoya Inovasi Sirkular Mandiri</p>
-          <p class="intern__org">HIMATRONIKA-AI UPI Purwakarta · funded by Kemdiktisaintek (Belmawa)</p>
+          <p class="domain">2 Jun to 2 Oct 2026 · Desa Karoya, Purwakarta</p>
+          <h3>PPK Ormawa 2026 Implementation Team <span class="badge"><i></i>Funded</span></h3>
+          <p class="name">KARISMA (Karoya Inovasi Sirkular Mandiri)</p>
+          <p class="intern__org">HIMATRONIKA-AI UPI Purwakarta, funded by Kemdiktisaintek</p>
           <p class="intern__desc">
-            KARISMA empowers poultry farmers in Desa Karoya through an alternative feed business,
-            continuing education and business management, so the village can run a circular,
-            self-reliant economy. I was part of the implementation team from June to October 2026.
+            KARISMA is our student association's community program in Desa Karoya. We work with local poultry farmers on making alternative feed, hold training sessions, and help small businesses (UMKM) manage their business better. I was on the implementation team from June to October 2026.
           </p>
           <p class="intern__desc intern__desc--note">
-            <b>What is PPK Ormawa?</b> The Student Organization Capacity Building Program
-            (Program Penguatan Kapasitas Organisasi Kemahasiswaan) is a national program in which
-            student organizations design and run community empowerment projects in villages.
-            In 2026, 226 subproposals from 105 universities were funded out of 2,192 submitted.
+            <b>About PPK Ormawa:</b> it's a national program from Kemdiktisaintek where student organizations run empowerment projects in villages. In 2026 only 226 of 2,192 proposals got funded, and ours was one of them.
           </p>
           <dl class="intern__facts">
             <div><dt>Role</dt><dd>Implementation team</dd></div>
             <div><dt>Selection</dt><dd>1 of 226 funded</dd></div>
-            <div><dt>Period</dt><dd>Jun — Oct 2026</dd></div>
+            <div><dt>Period</dt><dd>Jun to Oct 2026</dd></div>
           </dl>
           <ul class="mini">
             <li>Alternative poultry feed</li><li>Farmer partners</li><li>UMKM training</li><li>UMKM visits</li><li>Circular economy</li>
@@ -264,41 +246,37 @@
 
       <article class="intern reveal">
         <div class="intern__body">
-          <p class="domain">Jul — Aug 2025 · Purwakarta</p>
-          <h3>Intern — Telecommunications &amp; Informatics</h3>
+          <p class="domain">Jul to Aug 2025 · Purwakarta</p>
+          <h3>Telecommunications &amp; Informatics Intern</h3>
           <p class="name">Dinas Komunikasi dan Informatika</p>
           <p class="intern__org">Kabupaten Purwakarta · Telematics division</p>
           <p class="intern__desc">
-            Five weeks in the Telematics division, the team behind the regency's ICT infrastructure
-            and e-government services. I helped with the division's day-to-day technical work and
-            built a dashboard to present the division's data more clearly.
+            I spent five weeks in the Telematics division, which takes care of the regency's ICT infrastructure and e-government services. I helped with the team's daily technical work and made a dashboard so their data was easier to read.
           </p>
           <ul class="mini">
             <li>Dashboard development</li><li>Data visualisation</li><li>ICT infrastructure</li><li>E-government</li>
           </ul>
           <dl class="intern__facts">
             <div><dt>Duration</dt><dd><span data-count="5">0</span> weeks</dd></div>
-            <div><dt>Period</dt><dd>24 Jul — 29 Aug 2025</dd></div>
+            <div><dt>Period</dt><dd>24 Jul to 29 Aug 2025</dd></div>
             <div><dt>Division</dt><dd>Telematics</dd></div>
           </dl>
           <button class="btn btn--primary btn--small magnetic" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">View certificate <span class="arr">↗</span></button>
         </div>
         <figure class="intern__cert" data-cursor="Zoom" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">
           <img src="assets/cert-diskominfo.webp" alt="Internship certificate from Diskominfo Purwakarta" loading="lazy">
-          <figcaption>intern, done ✓</figcaption>
+          <figcaption>internship done</figcaption>
         </figure>
       </article>
 
       <article class="intern intern--flip reveal">
         <div class="intern__body">
           <p class="domain">Odd semester 2025/2026 · UPI Purwakarta</p>
-          <h3>Teaching Assistant — Engineering Mathematics</h3>
-          <p class="name">Matematika Teknik · calculus</p>
+          <h3>Engineering Mathematics Teaching Assistant</h3>
+          <p class="name">Matematika Teknik (calculus)</p>
           <p class="intern__org">Mechatronics &amp; Artificial Intelligence study program · Universitas Pendidikan Indonesia</p>
           <p class="intern__desc">
-            Teaching assistant for Engineering Mathematics (Matematika Teknik), a course that focuses
-            on calculus. I supported the lecturer in class and helped fellow students work through
-            calculus problems: limits, derivatives and integrals, and how they show up in engineering.
+            I was a teaching assistant for Matematika Teknik, a course that mostly covers calculus. I helped the lecturer in class and helped students with exercises on limits, derivatives and integrals.
           </p>
           <ul class="mini">
             <li>Calculus</li><li>Limits</li><li>Derivatives</li><li>Integrals</li><li>Peer tutoring</li>
@@ -312,7 +290,7 @@
         </div>
         <figure class="intern__cert" data-cursor="Zoom" data-zoom="assets/cert-asdos.webp" data-zoom-alt="Teaching assistant certificate, Calculus course, UPI Purwakarta">
           <img src="assets/cert-asdos.webp" alt="Teaching assistant certificate, Calculus course, UPI Purwakarta" loading="lazy" width="732" height="520">
-          <figcaption>asdos era ∫ dx ✓</figcaption>
+          <figcaption>asdos ∫ dx</figcaption>
         </figure>
       </article>
       </div>
@@ -324,9 +302,9 @@
     <div class="glow" aria-hidden="true"></div>
     <div class="wrap split">
       <header class="sec-intro sec-intro--sticky reveal">
-        <p class="label label--light">03 — Journey</p>
+        <p class="label label--light">03 / Journey</p>
         <h2 class="h2">Awards &amp; <em>education</em></h2>
-        <p>Competitions along the way and the campus where it all started.</p>
+        <p>Awards, funding and where I study.</p>
         <dl class="jstats">
           <div><dt>3</dt><dd>national-level achievements</dd></div>
           <div><dt>Top 40</dt><dd>Gimersia 2026</dd></div>
@@ -338,14 +316,12 @@
       <ol class="timeline">
         <li class="timeline__fill" aria-hidden="true"></li>
         <li class="tl reveal">
-          <p class="tl__date">Nov — Dec 2026 · Competition</p>
+          <p class="tl__date">Nov to Dec 2026 · Competition</p>
           <div class="tl__card">
             <div class="tl__text">
-              <h3>Top 40 — Gimersia 2026</h3>
+              <h3>Top 40 at Gimersia 2026</h3>
               <p class="tl__org">Team Midnight Fiction · Universitas Pendidikan Indonesia</p>
-              <p>Reached the top 40 with <em>Cecagen</em>, a narrative management game made in Godot.
-                 Eca, a spirit trapped in the unseen world, runs the Warung Gaib to collect the offerings
-                 that open her way home.</p>
+              <p>Our team made it to the top 40 with <em>Cecagen</em>, a narrative management game we built in Godot.</p>
               <ul class="tl__tags"><li>Game producer</li><li>Game designer</li><li>Programmer</li><li>Godot · GDScript</li></ul>
               <div class="tl__actions">
                 <a class="chip-btn" href="https://syaww-19.itch.io/team-id-midnight-fiction-universitas-pendidikan-indonesia" target="_blank" rel="noopener">Play on itch.io ↗</a>
@@ -360,10 +336,9 @@
           <p class="tl__date">May 2026 · National funding</p>
           <div class="tl__card">
             <div class="tl__text">
-              <h3>Funded — PPK Ormawa 2026</h3>
+              <h3>Funded by PPK Ormawa 2026</h3>
               <p class="tl__org">KARISMA · HIMATRONIKA-AI UPI Purwakarta · Kemdiktisaintek</p>
-              <p>Our village empowerment proposal for poultry farmers in Desa Karoya was one of 226
-                 subproposals funded nationwide, out of 2,192 submitted.</p>
+              <p>Our proposal for working with poultry farmers in Desa Karoya was one of 226 funded across Indonesia, out of 2,192 submitted.</p>
               <ul class="tl__tags"><li>National level</li><li>Community empowerment</li><li>Implementation team</li></ul>
               <div class="tl__actions">
                 <button class="chip-btn" data-zoom="assets/cert-ppko.webp" data-zoom-alt="PPK Ormawa 2026 implementation team certificate">View certificate ↗</button>
@@ -379,10 +354,9 @@
           <p class="tl__date">Nov 2025 · Award</p>
           <div class="tl__card">
             <div class="tl__text">
-              <h3>3rd Place — Tech Innovation Competition</h3>
+              <h3>3rd Place, Tech Innovation Competition</h3>
               <p class="tl__org">STEM Indonesia · National level</p>
-              <p>Awarded as a young innovator in a national competition advancing science, technology,
-                 engineering and mathematics.</p>
+              <p>Won 3rd place in a national innovation competition held by STEM Indonesia.</p>
               <ul class="tl__tags"><li>National level</li><li>Young innovator</li><li>STEM</li></ul>
               <div class="tl__actions">
                 <button class="chip-btn" data-zoom="assets/cert-tech-innovation.webp" data-zoom-alt="Certificate: 3rd place, Tech Innovation Competition, STEM Indonesia">View certificate ↗</button>
@@ -394,14 +368,12 @@
           </div>
         </li>
         <li class="tl reveal">
-          <p class="tl__date">2024 — now · Education</p>
+          <p class="tl__date">Since 2024 · Education</p>
           <div class="tl__card">
             <div class="tl__text">
               <h3>Mechatronics &amp; Artificial Intelligence</h3>
               <p class="tl__org">Universitas Pendidikan Indonesia · Purwakarta campus</p>
-              <p>Studying how mechanical systems, electronics and AI come together. Outside class I
-                 build IoT prototypes, and in odd semester 2025/2026 I was a teaching assistant for
-                 Engineering Mathematics (calculus).</p>
+              <p>I'm studying Mechatronics and AI at the Purwakarta campus. Besides classes, I build IoT prototypes, and in the 2025/2026 odd semester I was a teaching assistant for Matematika Teknik.</p>
               <ul class="tl__tags"><li>Embedded systems</li><li>IoT</li><li>Artificial intelligence</li><li>Teaching assistant</li></ul>
               <div class="tl__actions">
                 <a class="chip-btn" href="#internship">See experience ↓</a>
@@ -417,8 +389,8 @@
   <section class="section" id="toolkit">
     <div class="wrap">
       <header class="sec-intro reveal">
-        <p class="label">04 — Toolkit</p>
-        <h2 class="h2">What I <em>work with</em></h2>
+        <p class="label">04 / Toolkit</p>
+        <h2 class="h2">Tools I <em>use</em></h2>
       </header>
       <div class="skills">
         <div class="skill reveal" style="--d:0s"><span class="skill__ico">🔌</span><h3>Hardware</h3>
@@ -466,46 +438,46 @@
   <section class="section section--soft" id="moments">
     <div class="wrap">
       <header class="sec-intro reveal">
-        <p class="label">05 — Moments</p>
+        <p class="label">05 / Moments</p>
         <h2 class="h2">Proud <em>moments</em></h2>
-        <p>Little snapshots from the bench, the stage and the screen. Tap one to look closer.</p>
+        <p>Some photos from projects, competitions and programs. Click a photo to see it bigger.</p>
       </header>
       <div class="wall">
         <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-tech-innovation.webp" data-zoom-alt="Certificate: 3rd place, Tech Innovation Competition">
           <div class="ph"><img src="assets/cert-tech-innovation.webp" alt="" loading="lazy"></div>
-          <figcaption>3rd place! 🏆<small>Tech Innovation · Nov 2025</small></figcaption>
+          <figcaption>3rd place 🏆<small>Tech Innovation · Nov 2025</small></figcaption>
         </figure>
         <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/smart-entrance-hw.webp" data-zoom-alt="ESP32 and HC-SR04 prototype on a breadboard">
           <div class="ph"><img src="assets/smart-entrance-hw.webp" alt="" loading="lazy"></div>
-          <figcaption>late-night wiring<small>Smart Entrance prototype</small></figcaption>
+          <figcaption>wiring the prototype<small>Smart Entrance prototype</small></figcaption>
         </figure>
         <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cecagen.webp" data-zoom-alt="Cecagen title screen">
           <div class="ph"><img src="assets/cecagen.webp" alt="" loading="lazy"></div>
-          <figcaption>Top 40 Gimersia ✦<small>Cecagen · Nov — Dec 2026</small></figcaption>
+          <figcaption>Top 40 Gimersia<small>Cecagen · Nov to Dec 2026</small></figcaption>
         </figure>
         <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">
           <div class="ph"><img src="assets/cert-diskominfo.webp" alt="" loading="lazy"></div>
-          <figcaption>intern, done ✓<small>Diskominfo Purwakarta · 2025</small></figcaption>
+          <figcaption>internship done<small>Diskominfo Purwakarta · 2025</small></figcaption>
         </figure>
         <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-asdos.webp" data-zoom-alt="Teaching assistant certificate, Calculus course, UPI Purwakarta">
           <div class="ph"><img src="assets/cert-asdos.webp" alt="" loading="lazy"></div>
-          <figcaption>asdos era ∫ dx ✓<small>Teaching Assistant · 2025/2026</small></figcaption>
+          <figcaption>asdos ∫ dx<small>Teaching Assistant · 2025/2026</small></figcaption>
         </figure>
         <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/verdant.webp" data-zoom-alt="VERDANT concept illustration">
           <div class="ph"><img src="assets/verdant.webp" alt="" loading="lazy"></div>
-          <figcaption>for the soil 🌱<small>VERDANT concept</small></figcaption>
+          <figcaption>VERDANT 🌱<small>concept illustration</small></figcaption>
         </figure>
         <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/ppko-final-selection.webp" data-zoom-alt="PPK Ormawa 2026 final funding selection">
           <div class="ph"><img src="assets/ppko-final-selection.webp" alt="" loading="lazy"></div>
-          <figcaption>we got funded! 🎉<small>PPK Ormawa 2026 · KARISMA</small></figcaption>
+          <figcaption>we got funded 🎉<small>PPK Ormawa 2026 · KARISMA</small></figcaption>
         </figure>
         <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/ppko-farmers.webp" data-zoom-alt="KARISMA team with partner poultry farmers">
           <div class="ph"><img src="assets/ppko-farmers.webp" alt="" loading="lazy"></div>
-          <figcaption>with the farmers 🐔<small>Desa Karoya · 2026</small></figcaption>
+          <figcaption>with the farmers<small>Desa Karoya · 2026</small></figcaption>
         </figure>
         <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-ppko.webp" data-zoom-alt="PPK Ormawa 2026 implementation team certificate">
           <div class="ph"><img src="assets/cert-ppko.webp" alt="" loading="lazy"></div>
-          <figcaption>tim pelaksana ✓<small>PPK Ormawa · Jun — Oct 2026</small></figcaption>
+          <figcaption>tim pelaksana<small>PPK Ormawa · Jun to Oct 2026</small></figcaption>
         </figure>
       </div>
     </div>
@@ -516,9 +488,9 @@
     <div class="wrap">
       <div class="contact reveal">
         <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
-        <p class="label label--light">06 — Contact</p>
-        <h2>Let's build something <em>together</em></h2>
-        <p>Looking for an IoT or automation intern? I'd love to hear about your team and what you're building.</p>
+        <p class="label label--light">06 / Contact</p>
+        <h2>Let's <em>talk</em></h2>
+        <p>I'm looking for an internship in IoT or automation. If your team has an opening, feel free to email me.</p>
         <div class="mail">
           <a class="mail__addr" href="mailto:nurjihanrizkythahira@gmail.com">nurjihanrizkythahira@gmail.com</a>
           <button class="copy" data-copy="nurjihanrizkythahira@gmail.com">Copy email</button>
