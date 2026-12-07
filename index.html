@@ -14,14 +14,13 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
 
 <div class="progress" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true"><span></span></div>
-<div class="bg-blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="bg-grid" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
 
 <header class="nav">
@@ -47,15 +46,14 @@
   <section class="hero">
     <div class="wrap hero__grid">
       <div class="hero__copy">
-        <p class="hi reveal">Hi, I'm Nurjihan Rizky Thahira <span class="wave">👋</span></p>
-        <p class="nick reveal">friends call me <b>Zizi</b></p>
-        <h1 class="hero__title reveal" style="--d:.08s">
-          I like building <em>IoT projects<svg class="scribble" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 60 4, 120 4, 180 10 S 270 16, 297 6"/></svg></em> with ESP32 and sensors.
-        </h1>
-        <p class="hero__lead reveal" style="--d:.16s">
+        <p class="boot reveal"><span class="boot__dot"></span>online · Purwakarta, ID</p>
+        <h1 class="hero__name reveal" style="--d:.06s">Nurjihan <i>Rizky</i> Thahira</h1>
+        <p class="nick reveal" style="--d:.1s">or just <b>Zizi</b> 👋</p>
+        <p class="hero__title reveal" style="--d:.14s">I like building <mark>IoT projects</mark> with ESP32 and sensors.</p>
+        <p class="hero__lead reveal" style="--d:.2s">
           I'm a Mechatronics and AI student at Universitas Pendidikan Indonesia, Purwakarta campus. Most of my projects start on a breadboard with an ESP32 and a few sensors, and I usually end up making a dashboard to see the data.
         </p>
-        <div class="hero__actions reveal" style="--d:.24s">
+        <div class="hero__actions reveal" style="--d:.26s">
           <a href="#work" class="btn btn--primary magnetic">See my work <span class="arr">→</span></a>
           <a href="mailto:nurjihanrizkythahira@gmail.com" class="btn btn--ghost magnetic">Email me</a>
         </div>
@@ -67,26 +65,28 @@
 
       <div class="stage reveal" style="--d:.1s">
         <canvas id="mesh" aria-hidden="true"></canvas>
-        <div class="ring" aria-hidden="true"></div>
-        <div class="blob">
-          <img src="assets/nurjihan.webp" alt="Portrait of Nurjihan Rizky Thahira" width="420" height="694">
+        <svg class="wires" aria-hidden="true"></svg>
+        <div class="device">
+          <div class="device__bar"><span class="mono">zizi.local</span><span class="live"><i></i>LIVE</span></div>
+          <div class="device__screen">
+            <img src="assets/nurjihan.webp" alt="Portrait of Nurjihan Rizky Thahira" width="420" height="694">
+          </div>
+          <span class="screw s-tl"></span><span class="screw s-tr"></span><span class="screw s-bl"></span><span class="screw s-br"></span>
         </div>
-        <div class="sticker s1"><span class="mono">ESP32</span> ⚡ sensors</div>
-        <div class="sticker s2"><span class="mono">MQTT</span> → dashboard</div>
-        <div class="sticker s3">🏆 3rd · STEM Indonesia</div>
-        <div class="sticker s4"><i></i> open to internships</div>
-        <p class="hint">(you can drag these around)</p>
+        <div class="sticker s1" data-msg="sensor online ⚡"><span class="mono">ESP32</span> sensors</div>
+        <div class="sticker s2" data-msg="data sent ✓"><span class="mono">MQTT</span> → dashboard</div>
+        <div class="sticker s3" data-msg="yay! 🏆">🏆 3rd · STEM Indonesia</div>
+        <div class="sticker s4" data-msg="let's talk ✉"><i></i> open to internships</div>
+        <p class="hint mono">drag the chips around ↺</p>
       </div>
     </div>
   </section>
 
-  <!-- RIBBONS -->
-  <div class="ribbons" aria-hidden="true">
-    <div class="ribbon r1"><div class="track">
-      <span>ESP32</span><span>HC-SR04</span><span>MQTT</span><span>Python</span><span>C / C++</span><span>Dashboards</span><span>Godot</span><span>NLP</span><span>AutoCAD</span><span>Sensors</span>
-    </div></div>
-    <div class="ribbon r2"><div class="track">
-      <span>3rd Place · Tech Innovation 2025</span><span>Top 40 · Gimersia 2026</span><span>Funded · PPK Ormawa 2026</span><span>Intern · Diskominfo Purwakarta</span><span>Teaching Assistant · Engineering Mathematics</span><span>Mechatronics &amp; AI · UPI</span>
+  <!-- SERIAL TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <span class="ticker__port mono">COM3 · 115200</span>
+    <div class="ticker__view"><div class="track">
+      <span>ESP32 ready</span><span>HC-SR04 distance ok</span><span>MQTT connected</span><span>3rd Place · Tech Innovation 2025</span><span>Top 40 · Gimersia 2026</span><span>Funded · PPK Ormawa 2026</span><span>Intern · Diskominfo Purwakarta</span><span>Teaching Assistant · Matematika Teknik</span><span>Mechatronics &amp; AI · UPI</span>
     </div></div>
   </div>
 
@@ -101,18 +101,19 @@
 
       <div class="cases">
         <article class="case reveal">
-          <div class="case__media tint-1" data-cursor="Play">
-            <span class="tagpin">IoT · Real-time</span>
+          <div class="case__media case__media--duo">
+            <div class="win__bar"><i></i><i></i><i></i><span class="mono">smart-entrance.mp4</span><em>IoT · Real-time</em></div>
             <div class="main">
               <video src="assets/smart-entrance.mp4" poster="assets/smart-entrance-poster.webp" muted loop playsinline preload="none"
                      aria-label="Screen recording of the Smart Entrance dashboard counting objects in real time"></video>
             </div>
-            <div class="float float--tall">
+            <div class="side">
               <video src="assets/smart-entrance-demo.mp4" poster="assets/smart-entrance-hw.webp" muted loop playsinline preload="none"
                      aria-label="Video of the ESP32 and ultrasonic sensor prototype on a breadboard"></video>
             </div>
           </div>
           <div class="case__body">
+            <span class="case__num">01</span>
             <p class="domain">IoT · ESP32 · MQTT</p>
             <h3>Smart Entrance</h3>
             <p class="name">object detection &amp; counter</p>
@@ -127,13 +128,14 @@
         </article>
 
         <article class="case reveal">
-          <div class="case__media tint-2" data-cursor="Zoom" data-zoom="assets/verdant.webp" data-zoom-alt="Concept illustration of the VERDANT soil moisture sensor">
-            <span class="tagpin">Concept illustration · R&amp;D</span>
+          <div class="case__media" data-zoom="assets/verdant.webp" data-zoom-alt="Concept illustration of the VERDANT soil moisture sensor">
+            <div class="win__bar"><i></i><i></i><i></i><span class="mono">verdant.webp</span><em>Concept illustration · R&amp;D</em></div>
             <div class="main">
               <img src="assets/verdant.webp" alt="Concept illustration of the VERDANT soil moisture sensor with an ESP32 and OLED display" loading="lazy" width="1200" height="800">
             </div>
           </div>
           <div class="case__body">
+            <span class="case__num">02</span>
             <p class="domain">Embedded · Agriculture</p>
             <h3>VERDANT <span class="badge"><i></i>In research &amp; development</span></h3>
             <p class="name">eco-friendly soil sensor</p>
@@ -147,13 +149,14 @@
         </article>
 
         <article class="case reveal">
-          <div class="case__media tint-3" data-cursor="Zoom" data-zoom="assets/zeko.webp" data-zoom-alt="ZEKO app screens">
-            <span class="tagpin">AI · EdTech · Prototype</span>
+          <div class="case__media" data-zoom="assets/zeko.webp" data-zoom-alt="ZEKO app screens">
+            <div class="win__bar"><i></i><i></i><i></i><span class="mono">zeko.webp</span><em>AI · EdTech · Prototype</em></div>
             <div class="main">
               <img src="assets/zeko.webp" alt="ZEKO app screens: welcome, login and register" loading="lazy" width="1020" height="696">
             </div>
           </div>
           <div class="case__body">
+            <span class="case__num">03</span>
             <p class="domain">AI · Speech · EdTech</p>
             <h3>ZEKO <span class="badge"><i></i>Prototype</span></h3>
             <p class="name">gamified speech learning</p>
@@ -167,13 +170,14 @@
         </article>
 
         <article class="case reveal">
-          <div class="case__media tint-4" data-cursor="Zoom" data-zoom="assets/cecagen.webp" data-zoom-alt="Cecagen title screen">
-            <span class="tagpin">🏆 Top 40 · Gimersia 2026</span>
+          <div class="case__media" data-zoom="assets/cecagen.webp" data-zoom-alt="Cecagen title screen">
+            <div class="win__bar"><i></i><i></i><i></i><span class="mono">cecagen.webp</span><em>🏆 Top 40 · Gimersia 2026</em></div>
             <div class="main">
               <img src="assets/cecagen.webp" alt="Cecagen title screen showing Eca in a misty forest" loading="lazy" width="1200" height="675">
             </div>
           </div>
           <div class="case__body">
+            <span class="case__num">04</span>
             <p class="domain">Game · Producer, designer &amp; programmer</p>
             <h3>Cecagen</h3>
             <p class="name">a spirit's way home</p>
@@ -205,12 +209,12 @@
 
       <article class="intern intern--feature reveal">
         <div class="intern__body">
-          <p class="domain">2 Jun to 2 Oct 2026 · Desa Karoya, Purwakarta</p>
+          <p class="domain">Jun to Nov 2026 · Desa Karoya, Purwakarta</p>
           <h3>PPK Ormawa 2026 Implementation Team <span class="badge"><i></i>Funded</span></h3>
           <p class="name">KARISMA (Karoya Inovasi Sirkular Mandiri)</p>
           <p class="intern__org">HIMATRONIKA-AI UPI Purwakarta, funded by Kemdiktisaintek</p>
           <p class="intern__desc">
-            KARISMA is our student association's community program in Desa Karoya. We work with local poultry farmers on making alternative feed, hold training sessions, and help small businesses (UMKM) manage their business better. I was on the implementation team from June to October 2026.
+            KARISMA is our student association's community program in Desa Karoya. We work with local poultry farmers on making alternative feed, hold training sessions, and help small businesses (UMKM) manage their business better. I was on the implementation team from June to November 2026.
           </p>
           <p class="intern__desc intern__desc--note">
             <b>About PPK Ormawa:</b> it's a national program from Kemdiktisaintek where student organizations run empowerment projects in villages. In 2026 only 226 of 2,192 proposals got funded, and ours was one of them.
@@ -218,7 +222,7 @@
           <dl class="intern__facts">
             <div><dt>Role</dt><dd>Implementation team</dd></div>
             <div><dt>Selection</dt><dd>1 of 226 funded</dd></div>
-            <div><dt>Period</dt><dd>Jun to Oct 2026</dd></div>
+            <div><dt>Period</dt><dd>Jun to Nov 2026</dd></div>
           </dl>
           <ul class="mini">
             <li>Alternative poultry feed</li><li>Farmer partners</li><li>UMKM training</li><li>UMKM visits</li><li>Circular economy</li>
@@ -226,19 +230,19 @@
           <button class="btn btn--primary btn--small magnetic" data-zoom="assets/cert-ppko.webp" data-zoom-alt="PPK Ormawa 2026 implementation team certificate">View certificate <span class="arr">↗</span></button>
         </div>
         <div class="mosaic">
-          <figure class="m-big" data-cursor="Zoom" data-zoom="assets/ppko-final-selection.webp" data-zoom-alt="PPK Ormawa 2026 teams at the final funding selection">
+          <figure class="m-big" data-zoom="assets/ppko-final-selection.webp" data-zoom-alt="PPK Ormawa 2026 teams at the final funding selection">
             <img src="assets/ppko-final-selection.webp" alt="" loading="lazy"><figcaption>final funding selection</figcaption>
           </figure>
-          <figure data-cursor="Zoom" data-zoom="assets/ppko-farmers.webp" data-zoom-alt="KARISMA team with partner poultry farmers">
+          <figure data-zoom="assets/ppko-farmers.webp" data-zoom-alt="KARISMA team with partner poultry farmers">
             <img src="assets/ppko-farmers.webp" alt="" loading="lazy"><figcaption>our farmer partners</figcaption>
           </figure>
-          <figure data-cursor="Zoom" data-zoom="assets/ppko-umkm-training.webp" data-zoom-alt="UMKM training session in Desa Karoya">
+          <figure data-zoom="assets/ppko-umkm-training.webp" data-zoom-alt="UMKM training session in Desa Karoya">
             <img src="assets/ppko-umkm-training.webp" alt="" loading="lazy"><figcaption>UMKM training</figcaption>
           </figure>
-          <figure data-cursor="Zoom" data-zoom="assets/ppko-umkm-visit.webp" data-zoom-alt="KARISMA team visiting a local UMKM">
+          <figure data-zoom="assets/ppko-umkm-visit.webp" data-zoom-alt="KARISMA team visiting a local UMKM">
             <img src="assets/ppko-umkm-visit.webp" alt="" loading="lazy"><figcaption>UMKM visit</figcaption>
           </figure>
-          <figure data-cursor="Zoom" data-zoom="assets/ppko-team.webp" data-zoom-alt="KARISMA implementation team">
+          <figure data-zoom="assets/ppko-team.webp" data-zoom-alt="KARISMA implementation team">
             <img src="assets/ppko-team.webp" alt="" loading="lazy"><figcaption>the KARISMA team</figcaption>
           </figure>
         </div>
@@ -263,7 +267,7 @@
           </dl>
           <button class="btn btn--primary btn--small magnetic" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">View certificate <span class="arr">↗</span></button>
         </div>
-        <figure class="intern__cert" data-cursor="Zoom" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">
+        <figure class="intern__cert" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">
           <img src="assets/cert-diskominfo.webp" alt="Internship certificate from Diskominfo Purwakarta" loading="lazy">
           <figcaption>internship done</figcaption>
         </figure>
@@ -288,7 +292,7 @@
           </dl>
           <button class="btn btn--primary btn--small magnetic" data-zoom="assets/cert-asdos.webp" data-zoom-alt="Teaching assistant certificate, Calculus course, UPI Purwakarta">View certificate <span class="arr">↗</span></button>
         </div>
-        <figure class="intern__cert" data-cursor="Zoom" data-zoom="assets/cert-asdos.webp" data-zoom-alt="Teaching assistant certificate, Calculus course, UPI Purwakarta">
+        <figure class="intern__cert" data-zoom="assets/cert-asdos.webp" data-zoom-alt="Teaching assistant certificate, Calculus course, UPI Purwakarta">
           <img src="assets/cert-asdos.webp" alt="Teaching assistant certificate, Calculus course, UPI Purwakarta" loading="lazy" width="732" height="520">
           <figcaption>asdos ∫ dx</figcaption>
         </figure>
@@ -327,7 +331,7 @@
                 <a class="chip-btn" href="https://syaww-19.itch.io/team-id-midnight-fiction-universitas-pendidikan-indonesia" target="_blank" rel="noopener">Play on itch.io ↗</a>
               </div>
             </div>
-            <button class="tl__thumb" data-cursor="Zoom" data-zoom="assets/cecagen.webp" data-zoom-alt="Cecagen title screen" aria-label="Enlarge Cecagen title screen">
+            <button class="tl__thumb" data-zoom="assets/cecagen.webp" data-zoom-alt="Cecagen title screen" aria-label="Enlarge Cecagen title screen">
               <img src="assets/cecagen.webp" alt="" loading="lazy">
             </button>
           </div>
@@ -345,7 +349,7 @@
                 <a class="chip-btn" href="#internship">See the program ↑</a>
               </div>
             </div>
-            <button class="tl__thumb" data-cursor="Zoom" data-zoom="assets/ppko-final-selection.webp" data-zoom-alt="PPK Ormawa 2026 teams at the final funding selection" aria-label="Enlarge final selection photo">
+            <button class="tl__thumb" data-zoom="assets/ppko-final-selection.webp" data-zoom-alt="PPK Ormawa 2026 teams at the final funding selection" aria-label="Enlarge final selection photo">
               <img src="assets/ppko-final-selection.webp" alt="" loading="lazy">
             </button>
           </div>
@@ -362,7 +366,7 @@
                 <button class="chip-btn" data-zoom="assets/cert-tech-innovation.webp" data-zoom-alt="Certificate: 3rd place, Tech Innovation Competition, STEM Indonesia">View certificate ↗</button>
               </div>
             </div>
-            <button class="tl__thumb" data-cursor="Zoom" data-zoom="assets/cert-tech-innovation.webp" data-zoom-alt="Certificate: 3rd place, Tech Innovation Competition, STEM Indonesia" aria-label="Enlarge Tech Innovation certificate">
+            <button class="tl__thumb" data-zoom="assets/cert-tech-innovation.webp" data-zoom-alt="Certificate: 3rd place, Tech Innovation Competition, STEM Indonesia" aria-label="Enlarge Tech Innovation certificate">
               <img src="assets/cert-tech-innovation.webp" alt="" loading="lazy">
             </button>
           </div>
@@ -442,42 +446,42 @@
         <h2 class="h2">Proud <em>moments</em></h2>
         <p>Some photos from projects, competitions and programs. Click a photo to see it bigger.</p>
       </header>
-      <div class="wall">
-        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-tech-innovation.webp" data-zoom-alt="Certificate: 3rd place, Tech Innovation Competition">
-          <div class="ph"><img src="assets/cert-tech-innovation.webp" alt="" loading="lazy"></div>
+      <div class="bento">
+        <figure class="tile reveal" data-zoom="assets/cert-tech-innovation.webp" data-zoom-alt="Certificate: 3rd place, Tech Innovation Competition">
+          <img src="assets/cert-tech-innovation.webp" alt="" loading="lazy">
           <figcaption>3rd place 🏆<small>Tech Innovation · Nov 2025</small></figcaption>
         </figure>
-        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/smart-entrance-hw.webp" data-zoom-alt="ESP32 and HC-SR04 prototype on a breadboard">
-          <div class="ph"><img src="assets/smart-entrance-hw.webp" alt="" loading="lazy"></div>
+        <figure class="tile reveal" data-zoom="assets/smart-entrance-hw.webp" data-zoom-alt="ESP32 and HC-SR04 prototype on a breadboard">
+          <img src="assets/smart-entrance-hw.webp" alt="" loading="lazy">
           <figcaption>wiring the prototype<small>Smart Entrance prototype</small></figcaption>
         </figure>
-        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cecagen.webp" data-zoom-alt="Cecagen title screen">
-          <div class="ph"><img src="assets/cecagen.webp" alt="" loading="lazy"></div>
+        <figure class="tile reveal" data-zoom="assets/cecagen.webp" data-zoom-alt="Cecagen title screen">
+          <img src="assets/cecagen.webp" alt="" loading="lazy">
           <figcaption>Top 40 Gimersia<small>Cecagen · Nov to Dec 2026</small></figcaption>
         </figure>
-        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">
-          <div class="ph"><img src="assets/cert-diskominfo.webp" alt="" loading="lazy"></div>
+        <figure class="tile reveal" data-zoom="assets/cert-diskominfo.webp" data-zoom-alt="Internship certificate from Diskominfo Purwakarta">
+          <img src="assets/cert-diskominfo.webp" alt="" loading="lazy">
           <figcaption>internship done<small>Diskominfo Purwakarta · 2025</small></figcaption>
         </figure>
-        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-asdos.webp" data-zoom-alt="Teaching assistant certificate, Calculus course, UPI Purwakarta">
-          <div class="ph"><img src="assets/cert-asdos.webp" alt="" loading="lazy"></div>
+        <figure class="tile reveal" data-zoom="assets/cert-asdos.webp" data-zoom-alt="Teaching assistant certificate, Calculus course, UPI Purwakarta">
+          <img src="assets/cert-asdos.webp" alt="" loading="lazy">
           <figcaption>asdos ∫ dx<small>Teaching Assistant · 2025/2026</small></figcaption>
         </figure>
-        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/verdant.webp" data-zoom-alt="VERDANT concept illustration">
-          <div class="ph"><img src="assets/verdant.webp" alt="" loading="lazy"></div>
+        <figure class="tile reveal" data-zoom="assets/verdant.webp" data-zoom-alt="VERDANT concept illustration">
+          <img src="assets/verdant.webp" alt="" loading="lazy">
           <figcaption>VERDANT 🌱<small>concept illustration</small></figcaption>
         </figure>
-        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/ppko-final-selection.webp" data-zoom-alt="PPK Ormawa 2026 final funding selection">
-          <div class="ph"><img src="assets/ppko-final-selection.webp" alt="" loading="lazy"></div>
+        <figure class="tile reveal" data-zoom="assets/ppko-final-selection.webp" data-zoom-alt="PPK Ormawa 2026 final funding selection">
+          <img src="assets/ppko-final-selection.webp" alt="" loading="lazy">
           <figcaption>we got funded 🎉<small>PPK Ormawa 2026 · KARISMA</small></figcaption>
         </figure>
-        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/ppko-farmers.webp" data-zoom-alt="KARISMA team with partner poultry farmers">
-          <div class="ph"><img src="assets/ppko-farmers.webp" alt="" loading="lazy"></div>
+        <figure class="tile reveal" data-zoom="assets/ppko-farmers.webp" data-zoom-alt="KARISMA team with partner poultry farmers">
+          <img src="assets/ppko-farmers.webp" alt="" loading="lazy">
           <figcaption>with the farmers<small>Desa Karoya · 2026</small></figcaption>
         </figure>
-        <figure class="polaroid reveal" data-cursor="Zoom" data-zoom="assets/cert-ppko.webp" data-zoom-alt="PPK Ormawa 2026 implementation team certificate">
-          <div class="ph"><img src="assets/cert-ppko.webp" alt="" loading="lazy"></div>
-          <figcaption>tim pelaksana<small>PPK Ormawa · Jun to Oct 2026</small></figcaption>
+        <figure class="tile reveal" data-zoom="assets/cert-ppko.webp" data-zoom-alt="PPK Ormawa 2026 implementation team certificate">
+          <img src="assets/cert-ppko.webp" alt="" loading="lazy">
+          <figcaption>tim pelaksana<small>PPK Ormawa · Jun to Nov 2026</small></figcaption>
         </figure>
       </div>
     </div>
@@ -487,17 +491,20 @@
   <section class="section" id="contact">
     <div class="wrap">
       <div class="contact reveal">
-        <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
+        <div class="term__bar"><i></i><i></i><i></i><span class="mono">~/contact</span></div>
+        <div class="term__body">
         <p class="label label--light">06 / Contact</p>
         <h2>Let's <em>talk</em></h2>
         <p>I'm looking for an internship in IoT or automation. If your team has an opening, feel free to email me.</p>
         <div class="mail">
+          <span class="prompt mono">$ mail</span>
           <a class="mail__addr" href="mailto:nurjihanrizkythahira@gmail.com">nurjihanrizkythahira@gmail.com</a>
           <button class="copy" data-copy="nurjihanrizkythahira@gmail.com">Copy email</button>
         </div>
         <div class="contact__links">
           <a href="https://github.com/nrzihanthr" target="_blank" rel="noopener" class="btn btn--light magnetic">GitHub ↗</a>
           <span class="where">📍 Purwakarta, Indonesia</span>
+        </div>
         </div>
       </div>
     </div>
